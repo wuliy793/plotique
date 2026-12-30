@@ -1,0 +1,10 @@
+{
+  "name": "plotique",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A polished, dependency-free Desmos-style graphing calculator for the web.",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
